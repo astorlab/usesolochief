@@ -43,3 +43,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Video production working assets.
+# NEVER deploy: this directory held raw application screenshots showing a real
+# account's email address, a WhatsApp connect token (in plain text and encoded
+# in a scannable QR image), and a live promo code. The whole Pages site is
+# served from the repository root (wrangler.toml: pages_build_output_dir = "."),
+# so anything tracked here is publicly fetchable and, since robots.txt allows
+# everything, crawlable and indexable.
+#
+# Keep source assets locally, out of the deployed build. Any replacement
+# screenshot must exclude the sidebar user row entirely.
+/public/video-assets/
